@@ -1,0 +1,6 @@
+.aside {
+  display: grid;
+  place-items: start center;
+  text-align: center;
+  font-weight: bold;
+}

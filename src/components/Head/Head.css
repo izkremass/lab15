@@ -1,0 +1,26 @@
+.head {
+  position: sticky;
+  top: 0;
+  background: #2c3e50;
+  padding: 1rem;
+  z-index: 100;
+}
+
+.head__nav {
+  display: flex;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.head__link {
+  color: white;
+  font-weight: bold;
+  padding: 0.5rem 1rem;
+  transition: background 0.3s;
+  border-radius: 4px;
+}
+
+.head__link:hover {
+  background: #34495e;
+}
